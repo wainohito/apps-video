@@ -630,7 +630,11 @@ typedef enum
                                    NSLocalizedString(@"“%@” can't be opened.", nil),
                                  [p lastPathComponent]],
                        @"%@", @"OK", nil, nil,
-                       [NSString stringWithUTF8String: error]);
+                       /* VDMedia's fixed reasons are keys in the table. */
+                       [[NSBundle mainBundle] localizedStringForKey:
+                           [NSString stringWithUTF8String: error]
+                                                              value: nil
+                                                              table: nil]);
       return nil;
     }
   return AUTORELEASE ([[VDPlayer alloc] initWithPath: p media: m]);

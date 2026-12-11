@@ -233,7 +233,7 @@
 "The camera stopped.\n%s" = "カメラが止まりました。\n%s";
 
 /* VDRecording.m:838 */
-"%@ Recording %@" = "%1$@ 収録 %2$@";
+"%@ Recording %@" = "%1$@収録 %2$@";
 
 /* VDRecording.m:839 */
 "Sound" = "オーディオ";
@@ -276,4 +276,11 @@
 
 /* VDStyle.m:275 */
 "%.2f GB" = "%.2f GB";
+
+/* VDMedia.c reasons, shown by VDPlayer.m */
+"It isn't a kind of video Video can open" = "ビデオで開ける種類のビデオではありません";
+
+"It has no video or sound" = "ビデオもオーディオも入っていません";
+
+"yyyy-MM-dd 'at' HH.mm.ss" = "yyyy-MM-dd HH.mm.ss";
 
