@@ -277,3 +277,10 @@
 /* VDStyle.m:275 */
 "%.2f GB" = "%.2f GB";
 
+/* VDMedia.c reasons, shown by VDPlayer.m */
+"It isn't a kind of video Video can open" = "It isn't a kind of video Video can open";
+
+"It has no video or sound" = "It has no video or sound";
+
+"yyyy-MM-dd 'at' HH.mm.ss" = "yyyy-MM-dd 'at' HH.mm.ss";
+

@@ -834,7 +834,8 @@ static const VDGlyph VDSourceGlyphs[] = { VDGlyphScreen, VDGlyphSelection,
   NSString *base, *candidate;
   int i;
 
-  [df setDateFormat: @"yyyy-MM-dd 'at' HH.mm.ss"];
+  [df setDateFormat: NSLocalizedString(@"yyyy-MM-dd 'at' HH.mm.ss",
+                                       @"date in a recording's file name")];
   base = [NSString stringWithFormat: NSLocalizedString(@"%@ Recording %@", nil),
                    source == VDSourceSound ? NSLocalizedString(@"Sound", nil) : NSLocalizedString(@"Camera", nil),
                    [df stringFromDate: [NSDate date]]];
